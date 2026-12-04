@@ -201,15 +201,3 @@ Additional manual testing is recommended for invalid text input, empty names, ne
 | GitHub Username | `muhammadalhatahir` |
 | GitHub Repository | `python-conditions-loops-assessment` |
 | Email | `muhammadtalhatahir01@gmail.com` |
-
-**Important:** Replace `YOUR_EMAIL_ADDRESS` with the email address associated with your GitHub account before submitting the project.
-
-## Git Commit Message
-
-Keep commit summaries clear and fewer than 50 characters.
-
-Suggested commit message:
-
-```text
-Add scholarship and pharmacy programs
-```
